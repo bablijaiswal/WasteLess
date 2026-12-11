@@ -1,0 +1,15 @@
+.ac-head{display:flex;align-items:center;gap:22px;flex-wrap:wrap;background:#10452a;color:#fff;border-radius:20px;padding:30px}
+.ac-head h1,.ac-head p{color:#fff;margin:0 0 4px}.ac-head h1{font-size:1.9rem}.ac-head>.m-btn{margin-left:auto;background:#ffc857;border-color:#ffc857;color:#10210f}
+.ac-avatar{display:grid;place-items:center;width:84px;height:84px;border-radius:50%;background:#e2f2d6;color:#10452a;font-size:1.8rem;font-weight:800}
+.ac-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;margin:20px 0}
+.ac-stats div,.ac-card{background:#fff;border:1px solid #e3eadc;border-radius:16px}.ac-stats div{padding:20px}.ac-stats b{display:block;font-size:2rem;color:#17633a}
+.ac-grid{display:grid;grid-template-columns:3fr 2fr;gap:20px;align-items:start}.ac-card{padding:26px}.ac-card h2{margin:0 0 6px;font-size:1.3rem}
+.ac-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:16px 0;border-top:1px solid #edf1e8}.ac-row>div{flex:1;min-width:200px}.ac-row h3,.ac-row p{margin:0}.ac-row p{font-size:.88rem}
+.ac-badge{display:inline-block;border-radius:20px;padding:4px 12px;font-size:.78rem;font-weight:700;background:#eef0ec;color:#444}
+.ac-badge.Available,.ac-badge.Verified,.ac-badge.Completed,.ac-badge.Collected{background:#dcf1d3;color:#17633a}
+.ac-badge.Pending,.ac-badge.Awaiting{background:#fff0c7;color:#7a5600}.ac-badge.Accepted{background:#dcecfb;color:#16548a}
+.ac-empty{border-top:1px solid #edf1e8;padding-top:20px}.ac-empty a{color:#17633a;font-weight:700}
+.ac-fields{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}.ac-fields label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:.9rem}.ac-fields .wide{grid-column:1/-1}
+.ac-fields input{width:100%;box-sizing:border-box;font:inherit;padding:11px 12px;border:1px solid #cfdcc6;border-radius:10px;background:#fff}.ac-fields input[readonly]{background:#f3f5f0;color:#5c6b58}
+.ac-actions{display:flex;justify-content:flex-end;align-items:center;gap:10px;flex-wrap:wrap}.ac-actions span{margin-right:auto;font-size:.9rem}.ac-actions button:disabled{opacity:.5;cursor:default}
+@media(max-width:960px){.ac-grid,.ac-fields{grid-template-columns:1fr}}
